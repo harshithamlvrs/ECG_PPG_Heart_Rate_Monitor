@@ -20,6 +20,9 @@ The ECG sensor measures the electrical activity of the heart, while the PPG sens
 - ECG electrodes
 - Connecting wires and other components
 
+# Hardware Setup
+<img width="479" height="555" alt="image" src="https://github.com/user-attachments/assets/1d499636-c477-4825-a213-e02c58b893c5" />
+
 ## Software and Tools
 - Arduino IDE – ESP32 programming
 - Python – Serial data collection and processing
